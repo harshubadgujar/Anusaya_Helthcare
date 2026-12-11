@@ -6,11 +6,13 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ScrollReveal from "@/components/ScrollReveal";
 import { LanguageProvider } from "@/lib/language";
 import BookingPrompt from "@/components/BookingPrompt";
+import { siteDescription, siteTitle, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Anusaya Health Care Services | Home Nursing in Pune & PCMC",
-  description:
-    "Professional home nursing and patient care services in Pune and PCMC, including 12 and 24 hour care, nursing procedures and elderly care.",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
+  alternates: { canonical: "/" },
   keywords: [
     "Anusaya Care",
     "AHCS",
@@ -24,13 +26,15 @@ export const metadata: Metadata = {
     "24/7 nursing care",
   ],
   openGraph: {
-    title: "Anusaya Care (AHCS) | Care You Can Trust at Home",
-    description:
-      "Trusted home healthcare services in Pune & PCMC. Patient care, nursing, elderly care, baby care & more.",
+    title: siteTitle,
+    description: siteDescription,
+    url: "/",
+    images: [{ url: "/anusaya-logo.jpeg", width: 800, height: 800, alt: "Anusaya Health Care Services logo" }],
     type: "website",
     locale: "en_IN",
-    siteName: "Anusaya Care",
+    siteName: "Anusaya Health Care Services",
   },
+  twitter: { card: "summary", title: siteTitle, description: siteDescription, images: ["/anusaya-logo.jpeg"] },
   robots: { index: true, follow: true },
   icons: {
     icon: "/favicon.svg",
