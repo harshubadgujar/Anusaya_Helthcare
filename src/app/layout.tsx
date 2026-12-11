@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
   alternates: { canonical: "/" },
+  verification: {
+    google: "I7FeY-_o-Va6y5b_Dzwb63NeefeT_mvzuS1L32h9PF0",
+  },
   keywords: [
     "Anusaya Care",
     "AHCS",
