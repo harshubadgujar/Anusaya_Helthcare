@@ -20,7 +20,7 @@ const business = {
     streetAddress: "Condominium complex, 6, Gujar Nagar, Sai Colony, Thergaon",
     addressLocality: "Pimpri-Chinchwad",
     addressRegion: "Maharashtra",
-    postalCode: "411033",
+    postalCode: "411001",
     addressCountry: "IN",
   },
   areaServed: [

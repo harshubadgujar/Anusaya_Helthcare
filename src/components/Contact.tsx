@@ -73,7 +73,7 @@ export default function Contact() {
               <div>
                 <p className="font-bold text-heading">{t("Address", "पत्ता")}</p>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  {t("Condominium complex, 6, Gujar Nagar, Sai Colony, Thergaon, Pimpri-Chinchwad, Maharashtra 411033", "कॉनडोमिनियम कॉम्प्लेक्स, ६, गुजर नगर, साई कॉलनी, थेरगाव, पिंपरी-चिंचवड, महाराष्ट्र ४११०३३")}
+                  {t("Condominium complex, 6, Gujar Nagar, Sai Colony, Thergaon, Pimpri-Chinchwad, Maharashtra 411001", "कॉनडोमिनियम कॉम्प्लेक्स, ६, गुजर नगर, साई कॉलनी, थेरगाव, पिंपरी-चिंचवड, महाराष्ट्र ४११००१")}
                 </p>
               </div>
             </div>
@@ -94,7 +94,7 @@ export default function Contact() {
           <div className="reveal-right overflow-hidden rounded-3xl border-2 border-gray-100 shadow-xl hover:shadow-2xl transition-shadow duration-400">
             <iframe
               title="Anusaya Care - AHCS Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.3!2d73.76!3d18.61!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b900e3085c25%3A0x94aaef3c34e25b86!2sThergaon%2C%20Pimpri-Chinchwad%2C%20Maharashtra%20411033!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+              src="https://www.google.com/maps?q=Anusaya%20Health%20Care%20Services%2C%206%20Gujar%20Nagar%2C%20Sai%20Colony%2C%20Thergaon%2C%20Pimpri-Chinchwad%2C%20Maharashtra%20411001&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: "450px" }}
