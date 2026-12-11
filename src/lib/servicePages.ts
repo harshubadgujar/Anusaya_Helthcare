@@ -1,0 +1,58 @@
+export const servicePages = [
+  {
+    slug: "home-nursing-care",
+    title: "12 & 24 Hour Home Nursing Care",
+    titleMr: "१२ व २४ तास घरगुती नर्सिंग सेवा",
+    description: "Day, night and round-the-clock home nursing support in Pune and PCMC, planned around the patient's needs and staff availability.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये रुग्णाच्या गरजेनुसार दिवस, रात्र आणि २४ तास घरगुती नर्सिंग सहाय्य.",
+    image: "/services/nursing.jpg",
+    services: ["24 Hours Home Nursing Care", "12 Hours Day & Night Nursing Care", "Male & Female Nurse at Home", "Post-Hospitalization Care"],
+  },
+  {
+    slug: "elderly-patient-care",
+    title: "Elderly Patient Nursing Care",
+    titleMr: "ज्येष्ठ रुग्णांसाठी नर्सिंग सेवा",
+    description: "Home nursing and daily support for older adults in Pune and PCMC, including monitoring and care coordination according to individual needs.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये ज्येष्ठ रुग्णांसाठी दैनंदिन सहाय्य, आरोग्य तपासणी आणि गरजेनुसार नर्सिंग सेवा.",
+    image: "/services/elderly.jpg",
+    services: ["Elderly Patient Care", "Dementia & Parkinson's Patient Care", "Palliative & End-of-Life Care", "Blood Pressure Monitoring"],
+  },
+  {
+    slug: "bedridden-patient-care",
+    title: "Bedridden Patient Care at Home",
+    titleMr: "अंथरुणाला खिळलेल्या रुग्णांची घरी काळजी",
+    description: "At-home support for bedridden patients in Pune and PCMC, including everyday care and nursing procedures when advised by the treating clinician.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये अंथरुणाला खिळलेल्या रुग्णांसाठी दैनंदिन मदत आणि डॉक्टरांच्या सल्ल्यानुसार नर्सिंग प्रक्रिया.",
+    image: "/services/bedridden-care.jpg",
+    services: ["Bedridden Patient Care", "Bed Sore Management", "Catheter Care & Catheterization", "Ryle's Tube (Ryle's Tube Feeding) Care"],
+  },
+  {
+    slug: "post-surgical-nursing-care",
+    title: "Post-Surgical Nursing Care at Home",
+    titleMr: "शस्त्रक्रियेनंतर घरी नर्सिंग सेवा",
+    description: "Nursing support after surgery or hospital discharge in Pune and PCMC, including prescribed dressing and health monitoring at home.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये शस्त्रक्रिया किंवा रुग्णालयातून घरी आल्यानंतर ड्रेसिंग व आरोग्य तपासणीसाठी नर्सिंग सहाय्य.",
+    image: "/services/post-surgery-care.jpg",
+    services: ["Post-Surgical Nursing Care", "Post-Hospitalization Care", "Wound Dressing", "Surgical Dressing", "Medication Administration as Prescribed"],
+  },
+  {
+    slug: "nursing-procedures-at-home",
+    title: "Nursing Procedures at Home",
+    titleMr: "घरी नर्सिंग प्रक्रिया",
+    description: "Prescribed injections, IV care, dressing, catheter care and routine monitoring at home in Pune and PCMC by suitable nursing staff.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये डॉक्टरांच्या सल्ल्यानुसार इंजेक्शन्स, IV, ड्रेसिंग, कॅथेटरची काळजी आणि नियमित तपासण्या.",
+    image: "/services/on-call-home-visit.jpg",
+    services: ["IM / IV / SC Injections", "IV Drip & IV Fluid Administration", "Wound Dressing", "Catheter Care & Catheterization", "Blood Pressure Monitoring", "Blood Sugar Monitoring", "Pulse & SpO2 Monitoring"],
+  },
+  {
+    slug: "specialised-patient-care",
+    title: "Specialised Patient Nursing Care",
+    titleMr: "विशेष रुग्णांसाठी नर्सिंग सेवा",
+    description: "Discuss home nursing needs for patients recovering after ICU or living with stroke, paralysis, dementia or cancer in Pune and PCMC.",
+    descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये आयसीयूनंतर बरे होणाऱ्या तसेच स्ट्रोक, अर्धांगवायू, स्मृतिभ्रंश किंवा कर्करोग असलेल्या रुग्णांसाठी नर्सिंग गरजांबद्दल चर्चा करा.",
+    image: "/services/patient-care.jpg",
+    services: ["Post-ICU Patient Care", "Critical Patient Nursing Support", "Stroke & Paralysis Patient Care", "Dementia & Parkinson's Patient Care", "Cancer Patient Nursing Care"],
+  },
+] as const;
+
+export type ServicePage = (typeof servicePages)[number];
