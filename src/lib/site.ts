@@ -1,7 +1,7 @@
 export const siteUrl = "https://www.anusayahelthcare.com";
 
 export const siteTitle =
-  "Anusaya Health Care Services | Home Nursing in Pune & PCMC";
+  "Home Nursing Services in Pune & PCMC | Anusaya Health Care Services";
 
 export const siteDescription =
-  "Professional home nursing and patient care services in Pune and PCMC, including 12 and 24 hour care, nursing procedures and elderly care.";
+  "Looking for a nurse at home in Pune or PCMC? Explore 12 and 24 hour home nursing, elderly and bedridden patient care, post-surgical support and nursing procedures.";

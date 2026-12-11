@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ServiceDetail from "@/components/ServiceDetail";
 import { servicePages } from "@/lib/servicePages";
+import { serviceContent } from "@/lib/serviceContent";
 import { siteUrl } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const service = servicePages.find((item) => item.slug === slug);
   if (!service) return {};
-  const title = `${service.title} in Pune & PCMC | Anusaya Health Care Services`;
+  const title = serviceContent[service.slug].searchTitle;
   const url = `${siteUrl}/services/${service.slug}`;
   return {
     title,
