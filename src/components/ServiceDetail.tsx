@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useCopy, useLanguage } from "@/lib/language";
 import { nursingServiceMarathi } from "@/lib/nursingServices";
 import { servicePages, type ServicePage } from "@/lib/servicePages";
@@ -14,7 +15,7 @@ export default function ServiceDetail({ service }: { service: ServicePage }) {
 
   return <div className="bg-white pt-32 pb-24 sm:pt-40">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <a href="/#services" className="text-sm font-semibold text-primary hover:underline">← {t("All nursing services", "सर्व नर्सिंग सेवा")}</a>
+      <Link href="/#services" className="text-sm font-semibold text-primary hover:underline">← {t("All nursing services", "सर्व नर्सिंग सेवा")}</Link>
       <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
         <div>
           <span className="inline-flex rounded-full bg-primary-light px-4 py-2 text-xs font-bold uppercase tracking-wider text-primary">{t("Home nursing in Pune & PCMC", "पुणे व पिंपरी-चिंचवडमध्ये घरगुती नर्सिंग")}</span>

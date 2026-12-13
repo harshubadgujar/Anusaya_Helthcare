@@ -5,7 +5,8 @@ import { useCopy } from "@/lib/language";
 
 export default function Hero() {
   const t = useCopy();
-  return <section className="relative overflow-hidden bg-gradient-to-br from-heading via-primary-dark to-primary bg-cover bg-[position:22%_center] pt-32 pb-28 sm:pt-40 sm:pb-36" style={{ backgroundImage: 'url("/doctor2.png")' }}>
+  return <section className="relative overflow-hidden bg-gradient-to-br from-heading via-primary-dark to-primary pt-32 pb-28 sm:pt-40 sm:pb-36">
+    <Image src="/doctor2.png" alt="" fill priority quality={75} sizes="100vw" className="object-cover object-[22%_center]" aria-hidden="true" />
     <div className="absolute inset-0 bg-gradient-to-r from-[#052a57]/90 via-[#0a3b78]/84 to-[#0b4ea2]/80" aria-hidden />
     <div className="pointer-events-none absolute right-4 top-[24%] w-40 mix-blend-multiply opacity-50 sm:right-[6%] sm:top-[22%] sm:w-72 lg:right-[8%] lg:top-[20%] lg:w-[25rem]" aria-hidden="true">
       <Image src="/anusaya-logo.jpeg" alt="" width={800} height={800} className="h-auto w-full rounded-full" />
@@ -16,13 +17,13 @@ export default function Hero() {
           <span className="availability-dot h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400 ring-4 ring-emerald-400/20" aria-hidden="true" />
           {t("Available 24/7 — Serving Pune & PCMC", "२४/७ उपलब्ध — पुणे व पिंपरी-चिंचवडमध्ये सेवा")}
         </span>
-        <h1 className="mx-auto mt-7 max-w-5xl text-center text-2xl font-extrabold leading-tight text-white sm:text-3xl lg:text-4xl">
-          {t("Anusaya Health Care Services", "अनुसया हेल्थ केअर सर्व्हिसेस")}
+        <h1 className="mx-auto mt-7 max-w-5xl text-center text-white">
+          <span className="block text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">{t("Anusaya Health Care Services", "अनुसया हेल्थ केअर सर्व्हिसेस")}</span>
+          <span className="mx-auto mt-4 block max-w-[58rem] text-2xl font-bold leading-snug sm:text-3xl lg:text-4xl">
+            <span className="block">{t("Professional Home Nursing", "व्यावसायिक घरगुती नर्सिंग")}</span>
+            <span className="shimmer-text mt-1 inline-block bg-clip-text text-transparent" style={{ backgroundImage: "linear-gradient(90deg, #bae6fd 0%, #ffffff 50%, #67e8f9 100%)" }}>{t("Care at Your Doorstep", "सेवा तुमच्या घरी")}</span>
+          </span>
         </h1>
-        <p className="mx-auto mt-4 max-w-[58rem] text-center text-2xl font-bold leading-snug text-white sm:text-3xl lg:text-4xl">
-          <span className="block">{t("Professional Home Nursing", "व्यावसायिक घरगुती नर्सिंग")}</span>
-          <span className="shimmer-text mt-1 inline-block bg-clip-text text-transparent" style={{ backgroundImage: "linear-gradient(90deg, #bae6fd 0%, #ffffff 50%, #67e8f9 100%)" }}>{t("Care at Your Doorstep", "सेवा तुमच्या घरी")}</span>
-        </p>
         <p className="mt-6 text-base font-semibold text-blue-100 sm:text-lg">{t("Genuine and Affordable Nursing Care & Patient Support in Pune and PCMC.", "पुणे आणि पिंपरी-चिंचवडमध्ये विश्वासार्ह व परवडणारी नर्सिंग आणि रुग्णसेवा.")}</p>
         <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-blue-100/90 sm:text-lg">{t("From elderly care to post-hospital recovery, our nursing professionals provide compassionate, personalised care in the comfort of your home.", "ज्येष्ठांची काळजी असो किंवा रुग्णालयातून घरी आल्यानंतरची सेवा, आमचे नर्सिंग कर्मचारी तुमच्या घरी काळजीपूर्वक आणि वैयक्तिक सहाय्य देतात.")}</p>
         <p className="mt-5 text-sm font-bold tracking-wide text-cyan-200 sm:text-base">{t("Your Family's Health. Our Responsibility.", "तुमच्या कुटुंबाचे आरोग्य, आमची जबाबदारी.")}</p>
