@@ -5,7 +5,7 @@ import WhyChooseUs from "@/components/WhyChooseUs";
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import CareProcess from "@/components/CareProcess";
-import { siteUrl } from "@/lib/site";
+import { googleBusinessProfileUrl, siteUrl } from "@/lib/site";
 
 const business = {
   "@context": "https://schema.org",
@@ -13,6 +13,7 @@ const business = {
   name: "Anusaya Health Care Services",
   url: siteUrl,
   logo: `${siteUrl}/anusaya-logo.jpeg`,
+  sameAs: [googleBusinessProfileUrl],
   telephone: "+91-88050-42117",
   email: "anusayahealthcareservices@gmail.com",
   address: {

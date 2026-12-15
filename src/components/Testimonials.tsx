@@ -2,6 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import { useCopy, useLanguage } from "@/lib/language";
+import { googleBusinessProfileUrl } from "@/lib/site";
 
 const testimonials = [
   {
@@ -109,9 +110,14 @@ export default function Testimonials() {
         </div>
         <div className="mt-10 text-center">
           <p className="text-gray-600">{t("Received care from our team? Share your experience.", "आमच्या टीमकडून सेवा घेतली आहे? तुमचा अनुभव सांगा.")}</p>
-          <button type="button" onClick={() => reviewDialogRef.current?.showModal()} aria-haspopup="dialog" className="mt-4 rounded-full bg-primary px-7 py-3 font-semibold text-white hover:bg-primary-dark">
-            {t("Write a Review", "अभिप्राय लिहा")}
-          </button>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            <button type="button" onClick={() => reviewDialogRef.current?.showModal()} aria-haspopup="dialog" className="rounded-full bg-primary px-7 py-3 font-semibold text-white hover:bg-primary-dark">
+              {t("Write a Review", "अभिप्राय लिहा")}
+            </button>
+            <a href={googleBusinessProfileUrl} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-full border border-primary/25 px-7 py-3 font-semibold text-primary hover:bg-primary-light">
+              {t("Read Google Reviews", "Google वरील अभिप्राय पाहा")}
+            </a>
+          </div>
         </div>
       </div>
       <dialog ref={reviewDialogRef} aria-labelledby="review-dialog-title" className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-lg overflow-y-auto rounded-3xl border border-primary/10 bg-white p-6 text-gray-800 shadow-2xl backdrop:bg-heading/70 sm:p-8">
