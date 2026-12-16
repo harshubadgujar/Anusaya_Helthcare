@@ -5,32 +5,32 @@ import { useCopy, useLanguage } from "@/lib/language";
 import { nursingServiceGroups, nursingServiceMarathi } from "@/lib/nursingServices";
 
 const featured = [
-  { slug: "home-nursing-care", en: "12 & 24 Hours Home Nursing", mr: "१२ व २४ तास घरगुती नर्सिंग", desc: "Flexible day, night and round-the-clock nursing support based on your patient's needs.", descMr: "रुग्णाच्या गरजेनुसार दिवस, रात्र किंवा संपूर्ण दिवस नर्सिंग सहाय्य.", image: "/services/nursing.jpg" },
-  { slug: "elderly-patient-care", en: "Elderly Patient Nursing Care", mr: "ज्येष्ठ रुग्णांसाठी नर्सिंग सेवा", desc: "Attentive support with daily care, medication reminders and health monitoring for older adults.", descMr: "ज्येष्ठांसाठी दैनंदिन काळजी, औषधांची आठवण आणि आरोग्य तपासणी.", image: "/services/elderly.jpg" },
+  { slug: "home-nursing-care", en: "12 & 24 Hours Home Nursing", mr: "१२ व २४ तास घरगुती नर्सिंग", desc: "Flexible day, night and round-the-clock nursing support based on your patient's needs.", descMr: "रुग्णाच्या गरजेनुसार दिवस, रात्र किंवा संपूर्ण दिवस नर्सिंग सहाय्य.", image: "/services/real-care/home-nursing-pune.webp" },
+  { slug: "elderly-patient-care", en: "Elderly Patient Nursing Care", mr: "ज्येष्ठ रुग्णांसाठी नर्सिंग सेवा", desc: "Attentive support with daily care, medication reminders and health monitoring for older adults.", descMr: "ज्येष्ठांसाठी दैनंदिन काळजी, औषधांची आठवण आणि आरोग्य तपासणी.", image: "/services/real-care/elderly-home-care-pune.webp" },
   { slug: "bedridden-patient-care", en: "Bedridden Patient Care", mr: "अंथरुणाला खिळलेल्या रुग्णांची काळजी", desc: "Assistance with hygiene, feeding, repositioning and everyday comfort at home.", descMr: "घरात स्वच्छता, आहार, स्थिती बदलणे आणि दैनंदिन आरामासाठी सहाय्य.", image: "/services/bedridden-care.jpg" },
   { slug: "post-surgical-nursing-care", en: "Post-Operative Nursing Care", mr: "शस्त्रक्रियेनंतर नर्सिंग सेवा", desc: "Support after surgery or hospital discharge, including prescribed wound care and vital monitoring.", descMr: "शस्त्रक्रिया किंवा रुग्णालयातून घरी आल्यानंतर जखमेची काळजी आणि आरोग्य तपासणी.", image: "/services/post-surgery-care.jpg" },
-  { slug: "nursing-procedures-at-home", en: "Nursing Procedures at Home", mr: "घरी नर्सिंग प्रक्रिया", desc: "Prescribed injections, IV care, wound dressing and routine health checks by trained staff.", descMr: "प्रशिक्षित कर्मचाऱ्यांकडून डॉक्टरांच्या सल्ल्यानुसार इंजेक्शन्स, IV, ड्रेसिंग आणि तपासण्या.", image: "/services/on-call-home-visit.jpg" },
+  { slug: "nursing-procedures-at-home", en: "Nursing Procedures at Home", mr: "घरी नर्सिंग प्रक्रिया", desc: "Prescribed injections, IV care, wound dressing and routine health checks by trained staff.", descMr: "प्रशिक्षित कर्मचाऱ्यांकडून डॉक्टरांच्या सल्ल्यानुसार इंजेक्शन्स, IV, ड्रेसिंग आणि तपासण्या.", image: "/services/real-care/wound-dressing-at-home-pune.webp" },
   { slug: "specialised-patient-care", en: "Specialised Patient Care", mr: "विशेष रुग्णसेवा", desc: "Care coordination for stroke, paralysis, dementia, cancer and patients recovering after ICU.", descMr: "स्ट्रोक, अर्धांगवायू, स्मृतिभ्रंश, कर्करोग आणि आयसीयूनंतरच्या रुग्णांसाठी काळजी.", image: "/services/patient-care.jpg" },
 ];
 
 const procedures = [
   { en: "Vital Signs & Blood Sugar", mr: "आरोग्य मोजमाप व रक्तातील साखर", desc: "BP, pulse, temperature, SpO2 and blood sugar checks at home.", descMr: "घरी रक्तदाब, नाडी, तापमान, SpO2 आणि रक्तातील साखरेची तपासणी.", image: "/services/procedure-vitals.png" },
   { en: "IV & Injection Care", mr: "IV व इंजेक्शन सेवा", desc: "Prescribed IV fluids and IM, IV or SC injections by trained nursing staff.", descMr: "प्रशिक्षित नर्सिंग कर्मचाऱ्यांकडून डॉक्टरांच्या सल्ल्यानुसार IV द्रव व इंजेक्शन्स.", image: "/services/procedure-iv.png" },
-  { en: "Wound Dressing & Bedsore Care", mr: "जखमेची ड्रेसिंग व बेडसोरची काळजी", desc: "Prescribed dressing, wound care and pressure-area support at home.", descMr: "डॉक्टरांच्या सल्ल्यानुसार घरी ड्रेसिंग, जखमेची आणि बेडसोरची काळजी.", image: "/services/procedure-dressing.png" },
+  { en: "Wound Dressing & Bedsore Care", mr: "जखमेची ड्रेसिंग व बेडसोरची काळजी", desc: "Prescribed dressing, wound care and pressure-area support at home.", descMr: "डॉक्टरांच्या सल्ल्यानुसार घरी ड्रेसिंग, जखमेची आणि बेडसोरची काळजी.", image: "/services/real-care/home-wound-dressing.webp" },
   { en: "Catheter & Tube Care", mr: "कॅथेटर व ट्यूबची काळजी", desc: "Care for catheters and feeding tubes as advised by the treating clinician.", descMr: "उपचार करणाऱ्या डॉक्टरांच्या सल्ल्यानुसार कॅथेटर व फीडिंग ट्यूबची काळजी.", image: "/services/procedure-tube-care.png" },
 ] as const;
 
 const existing = [
   ["Patient Care Taker", "रुग्ण परिचर", "Personal assistance with daily activities and comfort.", "दैनंदिन कामे आणि आरामासाठी वैयक्तिक सहाय्य.", "/services/patient-care.jpg"],
-  ["Elderly Care Taker", "ज्येष्ठ नागरिक परिचर", "Companionship and daily support for older adults.", "ज्येष्ठांसाठी सहवास आणि दैनंदिन मदत.", "/services/elderly.jpg"],
-  ["Home Nursing Care", "घरगुती नर्सिंग सेवा", "Nursing support at home according to patient needs.", "रुग्णाच्या गरजेनुसार घरी नर्सिंग सहाय्य.", "/services/nursing.jpg"],
+  ["Elderly Care Taker", "ज्येष्ठ नागरिक परिचर", "Companionship and daily support for older adults.", "ज्येष्ठांसाठी सहवास आणि दैनंदिन मदत.", "/services/real-care/elderly-home-care-pune.webp"],
+  ["Home Nursing Care", "घरगुती नर्सिंग सेवा", "Nursing support at home according to patient needs.", "रुग्णाच्या गरजेनुसार घरी नर्सिंग सहाय्य.", "/services/real-care/home-nursing-pune.webp"],
   ["Bedridden Patient Care", "अंथरुणाला खिळलेल्या रुग्णांची काळजी", "Support with hygiene, mobility and monitoring.", "स्वच्छता, हालचाल आणि तपासणीसाठी सहाय्य.", "/services/bedridden-care.jpg"],
   ["Baby Care Taker", "बाळाची काळजी घेणारे परिचर", "Care support for babies and young children.", "बाळे आणि लहान मुलांसाठी काळजी.", "/services/baby-care.jpg"],
   ["Post-Surgical Recovery", "शस्त्रक्रियेनंतरची काळजी", "Recovery assistance after an operation.", "शस्त्रक्रियेनंतर बरे होण्यासाठी सहाय्य.", "/services/post-surgery-care.jpg"],
   ["Physiotherapy at Home", "घरी फिजिओथेरपी", "Rehabilitation and mobility support at home.", "घरी पुनर्वसन आणि हालचालीसाठी सहाय्य.", "/services/physiotherapy.jpg"],
   ["First Aid Services", "प्रथमोपचार सेवा", "First aid assistance when needed.", "गरजेनुसार प्रथमोपचार सहाय्य.", "/services/first-aid.jpg"],
   ["Ambulance Services", "रुग्णवाहिका सेवा", "Help coordinating patient transport.", "रुग्ण वाहतुकीसाठी समन्वय.", "/services/ambulance.jpg"],
-  ["On-call Home Visit", "मागणीनुसार घरी भेट", "Arrange a healthcare visit at home.", "आरोग्यसेवेसाठी घरी भेट आयोजित करा.", "/services/on-call-home-visit.jpg"],
+  ["On-call Home Visit", "मागणीनुसार घरी भेट", "Arrange a healthcare visit at home.", "आरोग्यसेवेसाठी घरी भेट आयोजित करा.", "/services/real-care/wound-dressing-at-home-pune.webp"],
   ["CPR Training", "सीपीआर प्रशिक्षण", "CPR training and awareness programmes.", "सीपीआर प्रशिक्षण आणि जनजागृती कार्यक्रम.", "/services/cpr-training.jpg"],
 ] as const;
 

@@ -1,0 +1,32 @@
+export const realServicePhotos = [
+  {
+    src: "/services/real-care/home-nursing-pune.webp",
+    alt: "Anusaya care professional attending a patient at home, with the patient's face blurred",
+    title: "Nursing support at home",
+    titleMr: "घरी नर्सिंग सहाय्य",
+    caption: "Our team supporting a patient in a home care setting.",
+    captionMr: "घरगुती वातावरणात रुग्णाला सहाय्य करणारी आमची टीम.",
+    href: "/services/home-nursing-care",
+    position: "center",
+  },
+  {
+    src: "/services/real-care/wound-dressing-at-home-pune.webp",
+    alt: "Anusaya team member providing dressing care at home; the patient's face is outside the frame",
+    title: "Dressing care at home",
+    titleMr: "घरी ड्रेसिंग सेवा",
+    caption: "A home visit for patient dressing care.",
+    captionMr: "रुग्णाच्या ड्रेसिंगसाठी घरी भेट.",
+    href: "/services/nursing-procedures-at-home",
+    position: "center 30%",
+  },
+  {
+    src: "/services/real-care/elderly-home-care-pune.webp",
+    alt: "An elderly patient resting during home care, with the entire face blurred for privacy",
+    title: "Elderly care at home",
+    titleMr: "ज्येष्ठांची घरी काळजी",
+    caption: "Home care for an older patient, with privacy protected.",
+    captionMr: "गोपनीयता जपून ज्येष्ठ रुग्णाची घरी काळजी.",
+    href: "/services/elderly-patient-care",
+    position: "center 65%",
+  },
+] as const;

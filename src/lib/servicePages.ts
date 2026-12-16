@@ -5,7 +5,7 @@ export const servicePages = [
     titleMr: "१२ व २४ तास घरगुती नर्सिंग सेवा",
     description: "Day, night and round-the-clock home nursing support in Pune and PCMC, planned around the patient's needs and staff availability.",
     descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये रुग्णाच्या गरजेनुसार दिवस, रात्र आणि २४ तास घरगुती नर्सिंग सहाय्य.",
-    image: "/services/nursing.jpg",
+    image: "/services/real-care/home-nursing-pune.webp",
     services: ["24 Hours Home Nursing Care", "12 Hours Day & Night Nursing Care", "Male & Female Nurse at Home", "Post-Hospitalization Care"],
   },
   {
@@ -14,7 +14,7 @@ export const servicePages = [
     titleMr: "ज्येष्ठ रुग्णांसाठी नर्सिंग सेवा",
     description: "Home nursing and daily support for older adults in Pune and PCMC, including monitoring and care coordination according to individual needs.",
     descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये ज्येष्ठ रुग्णांसाठी दैनंदिन सहाय्य, आरोग्य तपासणी आणि गरजेनुसार नर्सिंग सेवा.",
-    image: "/services/elderly.jpg",
+    image: "/services/real-care/elderly-home-care-pune.webp",
     services: ["Elderly Patient Care", "Dementia & Parkinson's Patient Care", "Palliative & End-of-Life Care", "Blood Pressure Monitoring"],
   },
   {
@@ -41,7 +41,7 @@ export const servicePages = [
     titleMr: "घरी नर्सिंग प्रक्रिया",
     description: "Prescribed injections, IV care, dressing, catheter care and routine monitoring at home in Pune and PCMC by suitable nursing staff.",
     descriptionMr: "पुणे आणि पिंपरी-चिंचवडमध्ये डॉक्टरांच्या सल्ल्यानुसार इंजेक्शन्स, IV, ड्रेसिंग, कॅथेटरची काळजी आणि नियमित तपासण्या.",
-    image: "/services/on-call-home-visit.jpg",
+    image: "/services/real-care/wound-dressing-at-home-pune.webp",
     services: ["IM / IV / SC Injections", "IV Drip & IV Fluid Administration", "Wound Dressing", "Catheter Care & Catheterization", "Blood Pressure Monitoring", "Blood Sugar Monitoring", "Pulse & SpO2 Monitoring"],
   },
   {
