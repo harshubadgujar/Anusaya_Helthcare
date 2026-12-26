@@ -1,23 +1,25 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import { BookingFields } from "@/components/BookingForm";
 import { useCopy } from "@/lib/language";
 
 export default function BookingPrompt() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const t = useCopy();
+  const pathname = usePathname();
 
   useEffect(() => {
     const open = () => {
       if (!dialogRef.current?.open) dialogRef.current?.showModal();
     };
     window.addEventListener("open-booking-form", open);
-    if (window.location.hash !== "#booking") {
+    if (window.location.hash !== "#booking" && pathname !== "/services/construction-site-healthcare") {
       open();
     }
     return () => window.removeEventListener("open-booking-form", open);
-  }, []);
+  }, [pathname]);
 
   return (
     <dialog

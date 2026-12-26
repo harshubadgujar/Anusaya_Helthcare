@@ -9,6 +9,7 @@ export default function Footer() {
     ["/", t("Home", "मुख्यपृष्ठ")], ["/#services", t("Services", "सेवा")],
     ["/#nursing-care", t("All Nursing Services", "सर्व नर्सिंग सेवा")],
     ["/#more-services", t("More Services", "इतर सेवा")],
+    ["/services/construction-site-healthcare", t("Construction Site Healthcare", "बांधकामस्थळावरील आरोग्यसेवा")],
     ["/#booking", t("Book Now", "बुक करा")], ["/#why-us", t("Why Us", "आम्हालाच का निवडावे")],
     ["/#faq", t("FAQ", "प्रश्नोत्तरे")], ["/#contact", t("Contact", "संपर्क")],
   ];

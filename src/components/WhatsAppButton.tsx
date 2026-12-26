@@ -1,12 +1,16 @@
 "use client";
 
 import { useCopy } from "@/lib/language";
+import { usePathname } from "next/navigation";
 
 export default function WhatsAppButton() {
   const t = useCopy();
+  const isConstructionPage = usePathname() === "/services/construction-site-healthcare";
   const phoneNumber = "918805042117";
   const message = encodeURIComponent(
-    t("Hello, I would like to enquire about home nursing care. Please share the details.", "नमस्कार, मला घरगुती नर्सिंग सेवेबद्दल चौकशी करायची आहे. कृपया माहिती द्या.")
+    isConstructionPage
+      ? t("Hello, I would like to enquire about construction site first aid and occupational health services. Please share the details.", "नमस्कार, मला बांधकामस्थळावरील प्रथमोपचार आणि व्यावसायिक आरोग्य सेवांबद्दल चौकशी करायची आहे. कृपया माहिती द्या.")
+      : t("Hello, I would like to enquire about home nursing care. Please share the details.", "नमस्कार, मला घरगुती नर्सिंग सेवेबद्दल चौकशी करायची आहे. कृपया माहिती द्या.")
   );
 
   return (
