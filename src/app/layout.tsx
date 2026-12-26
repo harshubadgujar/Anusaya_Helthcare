@@ -31,7 +31,9 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title: siteTitle, description: siteDescription, images: ["/anusaya-logo.jpeg"] },
   robots: { index: true, follow: true },
   icons: {
-    icon: "/favicon.svg",
+    icon: [{ url: "/favicon.png", type: "image/png", sizes: "96x96" }],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
   },
 };
 
@@ -42,9 +44,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-      </head>
       <body className={`${inter.variable} bg-white text-gray-800 antialiased`}>
         <LanguageProvider>
           <Header />
